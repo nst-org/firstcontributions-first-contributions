@@ -84,9 +84,15 @@ At the bottom, you can see that the commit has been created.
 
 <img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/dt1-commit2.png" alt="commit your changes" />
 
-## Push changes to github
+## Push changes to GitHub
 
-Click on File->Options and sign-in to Github.com. Type in your Github username and password.
+To sign in to GitHub Desktop:
+
+- On macOS, click GitHub Desktop -> Settings.
+- On Windows, click File -> Options.
+- Open the Accounts tab and click Sign Into GitHub.com.
+- Click Continue With Browser.
+- Complete the sign-in process in your browser, then return to GitHub Desktop.
 
 <img src="https://firstcontributions.github.io/assets/gui-tool-tutorials/github-desktop-tutorial/dt1-sign-in.png" alt="log-in to Github" />
 
