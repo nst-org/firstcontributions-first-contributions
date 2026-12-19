@@ -63,7 +63,7 @@ Open up the command palette again by pressing `F1`. Type in `branch` and select 
 
 ## Make necessary changes
 
-Open `Contributors.md` and add your name anywhere in the file. This file contains GFM (GitHub Flavored Markdown) which is a proprietary flavor of the <a href="https://en.wikipedia.org/wiki/Markdown">markdown</a> syntax.
+Open `Contributors.md` and add your name anywhere in the file. This file uses [GitHub Flavored Markdown (GFM)](https://github.github.com/gfm/), a Markdown dialect based on CommonMark.
 
 Copy one of the other contributors&apos; lines and modify it with your name to make sure you get the syntax right - it can be picky. Save file to register change.
 
