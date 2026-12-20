@@ -46,7 +46,7 @@ cd <கோப்புறை>
 இந்த கட்டளையைப் பயன்படுத்தி களஞ்சியத்தை குளோன் செய்ய மேலே உள்ள படியில் நீங்கள் நகலெடுத்த சரத்தைப் பயன்படுத்தவும்
 
 ```பேஷ்
-git குளோன் <repo-url>
+git clone <repo-url>
 ```
 
 <img src="https://firstcontributions.github.io/assets/cli-tool-tutorials/git-bash-windows-tutorial/gb-clone-2.png" alt="களஞ்சியத்தை குளோன்" />
