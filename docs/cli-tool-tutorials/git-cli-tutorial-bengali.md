@@ -39,13 +39,13 @@
 
 ৩. সেই ফোল্ডারে যান যেখানে আপনি প্রোজেক্টটি রাখতে চান:
 
-cd <folder>
+`cd <folder>`
 
 <img src="https://firstcontributions.github.io/assets/cli-tool-tutorials/git-bash-windows-tutorial/gb-terminal-2.png" alt="cd into a folder" />
 
 ৪. এবার রিপোজিটরিটি ক্লোন করুন:
 
-git clone <repo-url>
+`git clone <repo-url>`
 
 <img src="https://firstcontributions.github.io/assets/cli-tool-tutorials/git-bash-windows-tutorial/gb-clone-2.png" alt="clone the repository" />
 
@@ -56,10 +56,10 @@ git clone <repo-url>
 
 নিচের কমান্ড ব্যবহার করে একটি নতুন ব্রাঞ্চ তৈরি করুন এবং সেই ব্রাঞ্চে চলে যান:
 
-git checkout -b <branch-name>
+`git checkout -b <branch-name>`
 
 
-👉 আপনার ব্রাঞ্চের নাম দিন <add-your-name>। যেমন:
+👉 আপনার ব্রাঞ্চের নাম দিন `<add-your-name>`। যেমন:
 
 add-james-smith
 
@@ -91,7 +91,7 @@ git add file-name
 git commit -m "Add your-name to Contributors list"
 
 
-👉 <your-name> এর জায়গায় নিজের নাম লিখবেন।
+👉 `<your-name>` এর জায়গায় নিজের নাম লিখবেন।
 
 <img src="https://firstcontributions.github.io/assets/cli-tool-tutorials/git-bash-windows-tutorial/gb-commit.png" alt="commit changes" />
 
@@ -103,7 +103,7 @@ git log --oneline
 
 সব ধাপ শেষ হলে পরিবর্তনগুলো GitHub এ পাঠাতে হবে:
 
-git push origin <branch-name>
+`git push origin <branch-name>`
 
 <img src="https://firstcontributions.github.io/assets/cli-tool-tutorials/git-bash-windows-tutorial/gb-push.png" alt="push changes" />
 Pull Request পাঠান
